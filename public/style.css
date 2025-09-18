@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+#messages {
+  list-style: none;
+  padding: 0;
+}
+
+#messages li {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+form {
+  margin-top: 10px;
+}
